@@ -1,0 +1,7 @@
+format: FiftyOneDataset
+license: apache-2.0
+name: pidray
+tags:
+- fiftyone
+- image
+- object-detection
