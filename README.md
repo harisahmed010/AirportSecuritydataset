@@ -50,7 +50,7 @@ dataset_summary: '
 
   # Note: other available arguments include ''max_samples'', etc
 
-  dataset = fouh.load_from_hub("dgural/PIDray")
+  dataset = fouh.load_from_hub("voxel51/PIDray")
 
 
   # Launch the App
